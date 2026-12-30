@@ -1,0 +1,6 @@
+{
+  "name": "catppuccin-notifs",
+  "description": "Catppuccin notification cards for the Claude Code desktop app",
+  "owner": { "name": "Charles Raimbault" },
+  "plugins": [{ "name": "catppuccin-notifs", "source": "./" }]
+}

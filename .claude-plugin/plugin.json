@@ -1,0 +1,11 @@
+{
+  "name": "catppuccin-notifs",
+  "version": "0.1.0",
+  "description": "Catppuccin cards above the message box of the Claude Code desktop app when another session needs you, fails or finishes",
+  "author": { "name": "Charles Raimbault", "url": "https://github.com/CharlesRA" },
+  "homepage": "https://github.com/CharlesRA/catppuccin-notifs",
+  "repository": "https://github.com/CharlesRA/catppuccin-notifs",
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "keywords": ["notifications", "catppuccin", "sessions", "desktop"]
+}
